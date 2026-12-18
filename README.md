@@ -1,6 +1,6 @@
 Full Stack Developer!
 
-I am a software developer with 5+ years of professional IT experience, paasionate about building scalable, secure, and user-friendly applications.
+I am a software developer with 5+ years of professional IT experience, passionate  about building scalable, secure, and user-friendly applications.
 
 Technical Skills 
 * Backend: C#, .NET Core, MVC, MAUI, Entity Framework, Python, Flask
